@@ -1,0 +1,20 @@
+{
+  "name": "memori",
+  "package": "memori",
+  "version": "1.0.0",
+  "title": "مكتبة memori للغة APL",
+  "description": "مكتبة memori للغة APL. كلمات عربية للغة APL تلف حزمة memori.",
+  "entry": "memori_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "memori"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "memori"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-memori"
+}
